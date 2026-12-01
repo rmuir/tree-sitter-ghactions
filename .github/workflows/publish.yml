@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   github:
-    uses: tree-sitter/workflows/.github/workflows/release.yml@10c66d66e558b37df92e2a8ec5321218a6547b04
+    uses: tree-sitter/workflows/.github/workflows/release.yml@dca539e07998ac429e185349d3dd194d2c7418d3
     permissions:
       contents: write # create github release
       id-token: write # deploy
@@ -23,7 +23,7 @@ jobs:
       abi-version: 15
       generate: false
   crates:
-    uses: tree-sitter/workflows/.github/workflows/package-crates.yml@10c66d66e558b37df92e2a8ec5321218a6547b04
+    uses: tree-sitter/workflows/.github/workflows/package-crates.yml@dca539e07998ac429e185349d3dd194d2c7418d3
     permissions:
       id-token: write # deploy
     secrets:
@@ -32,7 +32,7 @@ jobs:
       abi-version: 15
       generate: false
   pypi:
-    uses: tree-sitter/workflows/.github/workflows/package-pypi.yml@10c66d66e558b37df92e2a8ec5321218a6547b04
+    uses: tree-sitter/workflows/.github/workflows/package-pypi.yml@dca539e07998ac429e185349d3dd194d2c7418d3
     permissions:
       id-token: write # deploy
     secrets:
@@ -41,7 +41,7 @@ jobs:
       abi-version: 15
       generate: false
   npm:
-    uses: tree-sitter/workflows/.github/workflows/package-npm.yml@10c66d66e558b37df92e2a8ec5321218a6547b04
+    uses: tree-sitter/workflows/.github/workflows/package-npm.yml@dca539e07998ac429e185349d3dd194d2c7418d3
     permissions:
       id-token: write # deploy
     secrets:
