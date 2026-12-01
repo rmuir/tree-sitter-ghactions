@@ -34,11 +34,11 @@
   },
   "devDependencies": {
     "prebuildify": "^6.0.1",
-    "tree-sitter-cli": "^0.27.1",
+    "tree-sitter-cli": "^0.27.2",
     "tree-sitter": "^0.25.1",
-    "oxlint": "1.89.0",
-    "oxlint-tsgolint": "7.0.2005",
-    "globals": "^17.13.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2008",
+    "globals": "^17.14.0",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
